@@ -3,7 +3,7 @@
 // Origem: E = evidência publicada, C = consenso IFOMPT, P = proposta do autor.
 // "nivel" = nível de preocupação a que o critério pertence (0 = só registo).
 const RVC = {
-  versao: "0.3, 1 dez 2026",
+  versao: "0.4, 1 dez 2026",
 
   observacao: [
     { id: "obs_marcha", txt: "Marcha alterada", en: "Abnormal gait", nivel: 1, origem: "C", paragem: true },

@@ -1,5 +1,5 @@
 // Service worker: guarda a app e o conteúdo para funcionar sem internet.
-const VERSAO = "v3";
+const VERSAO = "v4";
 const CACHE = "rvc-" + VERSAO;
 const FICHEIROS = ["./", "./index.html", "./app.css", "./app.js", "./dados.js", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/logo-emblema.png"];
