@@ -326,6 +326,6 @@
 
   window.addEventListener("beforeunload", (e) => { if (S.inicio) { e.preventDefault(); e.returnValue = ""; } });
   window.addEventListener("afterprint", () => { delete document.body.dataset.imprimir; });
-  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js");
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update());
   mostrar("inicio");
 })();
